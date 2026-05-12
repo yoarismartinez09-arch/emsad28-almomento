@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>EMSaD al Momento</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        color: white;
+    }
+
+    header {
+        text-align: center;
+        padding: 40px;
+        text-shadow: 2px 2px 10px rgba(0,0,0,0,5);
+    }
+
+    header h1 {
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+
+    nav {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        background: rgba(0,0,0,0.2);
+        padding: 15px;
+        backdrop-filter: blur(10px);
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #ffd700;
+        transform: scale(1.1);
+    }
+
+    section {
+        padding: 40px 20px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .card {
+        cursor: pointer;
+        border: 1px solid
+        rgba(255,255,0.2);
+        background: rgba(255,255,255,0.1);
+        padding: 20px;
+        border-radius: 15px;
+        backdrop-filter: blur(10px);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+
+    img {
+        width: 100%;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: rgba(0,0,0,0.3);
+    }
+
+    /* Animacion */
+    .fade {
+        animation: fadeIn 1s ease-in;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(20px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+</style>
+
+</head>
+
+<body>
+
+<header class="fade">
+    <h1>EMSaD 28 al Momento</h1>
+    <p>Noticias escolares en tiempo real</p>
+</header>
+
+<nav>
+    <a href="#eventos">Eventos</a>
+    <a href="#noticias">Noticias</a>
+    <a href="#galeria">Galería</a>
+    <a href="#opiniones">Opiniones</a>
+</nav>
+
+<section id="eventos" class="fade">
+    <h2> Proximos Eventos</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Muestra cultural de Colegió de Bachilleres</h3>
+            <p>28 de Abril</p>
+        </div>
+        <div class="card">
+            <h3>Reunión de la federación de Estudiantes</h3>
+            <p>29 de abril</p>
+        </div>
+        <div class="card">
+            <h3>Dia de las Madres</h3>
+            <p>10 de Mayo</p>
+        </div>
+<div class="card">
+            <h3>Muestra Académica de Transversalidad</h3>
+            <p>11 de Mayo</p>
+        </div>
+    </div>
+</section>
+
+<section id="noticias" class="fade">
+    <h2>Noticias</h2>
+    <div class="grid">
+        <div class="card">la presentación del proyecto:✨ 𝗫𝗜'𝗜𝗨𝗬: 𝗔𝗣𝗥𝗘𝗡𝗗𝗘 𝗬 𝗧𝗥𝗔𝗗𝗨𝗖𝗘 ✨Estamos muy orgullosos del esfuerzo, la investigación y la creatividad que han puesto en este trabajo.</div>
+        <div class="card">entrega de reconocimientos a los alumnos y asesores  que participaron en la XLII Muestra Cultural 2026 así como mejores promedios del segundo corte.</div>
+        <div class="card">en nuestro EMSAD 28, llevamos a cabo el simulacro con responsabilidad y orden, docentes y alumnos pusieron en práctica los procedimientos de evacuación y respuesta ante emergencias, reforzando la cultura de prevención y seguridad en nuestra comunidad educativa.</div>
+    </div>
+</section>
+
+<section id="galeria" class="fade">
+    <h2>Galería</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://scontent.ftsl1-1.fna.fbcdn.net/v/t39.30808-6/682146089_3982117881918528_576389140768894109_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Nl9xJev-26wQ7kNvwEnif2k&_nc_oc=AdrjF44btvg-hrPIx39rEm-QdFy6Vzw1eToW2LcwF0xa6-vtX8uJXWmxJ2sMIysqU4g&_nc_zt=23&_nc_ht=scontent.ftsl1-1.fna&_nc_gid=PXqvpIw6em1k7smA_hUjjw&_nc_ss=7b2a8&oh=00_Af4DOwhHDtDEf7hmT7ACligSzFt5_Ogj-Nps8Ub9OldY-g&oe=6A092BCF">
+        </div>
+        <div class="card">
+            <img src="https://scontent.ftsl1-1.fna.fbcdn.net/v/t39.30808-6/686908006_3983558425107807_3595705195449427768_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=KpP4_Dki8PgQ7kNvwHIukfL&_nc_oc=Adq9_obawDkOuo8kExL2NVQITe4kw3uHvDmRqWZt8EPCpkx77hFVEzD2I5yAib5H3hc&_nc_zt=23&_nc_ht=scontent.ftsl1-1.fna&_nc_gid=S-_kJvs8jOUnCeaUAT_poA&_nc_ss=7b2a8&oh=00_Af5XpMr3S5BQ9lYrCkVNJb_r_-Dr3UE3M6Z9IeP1JG8ucw&oe=6A09360B">
+        </div>
+        <div class="card">
+            <img src="https://scontent.ftsl1-1.fna.fbcdn.net/v/t39.30808-6/697166539_122293895528025744_5842813112273452567_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=109&ccb=1-7&_nc_sid=127cfc&_nc_ohc=i56ec3pUY_cQ7kNvwHA1l_u&_nc_oc=AdqzIr9iJvoc56szBCXOWiTqyZE4fq_5E1Kgo3ij8ygnPhJV8woYup6LTRPlHeJWyQU&_nc_zt=23&_nc_ht=scontent.ftsl1-1.fna&_nc_gid=SxGz3XoMrM4VqM-8hQPw2w&_nc_ss=7b2a8&oh=00_Af6kBXNwIxa_gbBe6ATtck317JJ3dwXnxXWgeTGFNSa5Ug&oe=6A093E9C">
+        </div>
+        <div class="card">
+            <img src="https://scontent.ftsl1-1.fna.fbcdn.net/v/t39.30808-6/690772814_3991761414287508_3097616491605836096_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xVHC4mG0q8AQ7kNvwEjmuVV&_nc_oc=AdrhKfRyc2e7tbVWURR-Ay644N0VNNePS9NXEM_8zPFxVx5tpUTYiF2tMGbyWFOR1nk&_nc_zt=23&_nc_ht=scontent.ftsl1-1.fna&_nc_gid=8kFSgmFlTOIs4PCWAxWYPw&_nc_ss=7b2a8&oh=00_Af7zKwzBKUAe9AEm0cYeGzBlmvGCFN9JsIoabHE0bBuIhg&oe=6A094B3D">
+        </div>
+        <div class="card">
+            <img src="https://scontent.ftsl1-1.fna.fbcdn.net/v/t39.30808-6/687034049_3991796254284024_6843674126801256452_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_ohc=VTze8auOexIQ7kNvwFU4Top&_nc_oc=Adrg5HJbusMtsuDUcTZqYLjbWXlZLRgkVMJDrbcf0-faA5ret6iTtu-XWfEE8PyStpQ&_nc_zt=23&_nc_ht=scontent.ftsl1-1.fna&_nc_gid=QcCOJVYOMXbtm8-R3Xky1w&_nc_ss=7b2a8&oh=00_Af4rZqd4Mmr8SbDLRFcbhATa1jLvrRQE9byDBilBd5jJ6g&oe=6A09489D">
+        </div>
+         <div class="card">
+            <img src="https://scontent.ftsl1-1.fna.fbcdn.net/v/t39.30808-6/690678763_3995170237279959_5538892019584344797_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Va7RpQ1CR30Q7kNvwH17n7t&_nc_oc=AdobrE305OihZ48Kly8hxVTCBZnsBtY1-525iD-JOJ0yO1Wy0JYKVDQh9zV0eXlN7N0&_nc_zt=23&_nc_ht=scontent.ftsl1-1.fna&_nc_gid=CBROBYGUE45bNR-2P32qOQ&_nc_ss=7b2a8&oh=00_Af7-y66Th4ErIPQeVFCkhOEw93JePNMr7ueziNjOtF-MSA&oe=6A09517B">
+        </div>
+         <div class="card">
+            <img src="https://scontent.ftsl1-1.fna.fbcdn.net/v/t39.30808-6/696060955_3997473377049645_8799252018005508557_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=104&ccb=1-7&_nc_sid=833d8c&_nc_ohc=mA1jck-jbqwQ7kNvwGUD5Dx&_nc_oc=AdoeMXX_HgG54gB_snYHYwCq097BQnLXkT7-43jCJIH7ukLSuAX7IC8EtopAF3SKUps&_nc_zt=23&_nc_ht=scontent.ftsl1-1.fna&_nc_gid=XvOrKziwyibVHjqtS2484A&_nc_ss=7b2a8&oh=00_Af6RnSIA4xF9CnKXjFQb-nU5YjGYrQxSg1q2odMXHPLemQ&oe=6A0962F9">
+        </div>
+<div class="card">
+            <img src="https://scontent.ftsl1-1.fna.fbcdn.net/v/t39.30808-6/698638934_3998627653600884_1705855720281521102_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_ohc=t1yRU62kKiMQ7kNvwEaizz_&_nc_oc=AdrxStAVf7oJ1dBlBQrtg4OwbeovQmyfFJ-03IP53sxPVlDCLD8JyiYbaHdiuJfb9Bo&_nc_zt=23&_nc_ht=scontent.ftsl1-1.fna&_nc_gid=KxM7Lhh7UWBot7Nz7hzrMA&_nc_ss=7a2a8&oh=00_Af5yrpRHL2v2NPqhan_bcUDmbN7mAOJWiCC0XVw835nI1w&oe=6A092D1D">
+        </div>
+    </div>
+</section>
+
+<section id="opiniones" class="fade">
+    <h2>Opiniones</h2>
+    <div class="grid">
+        <div class="card">¿Te gustó el estilo de la página?</div>
+        <div class="card">¿Qué sección fue tu favorita?</div>
+        <div class="card">¿Qué agregarías o cambiarías?</div>
+    </div>
+</section>
+
+<footer>
+    <p>  2026 EMSaD | Noticiero Estudiantil</p>
+</footer>
+
+</body>
+</html>
+scroll-behavior: smooth;
